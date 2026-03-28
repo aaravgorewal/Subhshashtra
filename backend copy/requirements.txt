@@ -1,0 +1,29 @@
+# MindSet-X MAS Backend Requirements
+
+# Web Framework
+fastapi==0.115.11
+uvicorn==0.34.0
+starlette==0.45.3
+pydantic==2.10.6
+pydantic-core==2.27.2
+
+# Vector Database
+qdrant-client==1.13.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+torch>=2.0.0
+transformers>=4.30.0
+huggingface-hub>=0.16.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Utilities
+python-dotenv==1.0.1
+python-multipart==0.0.20
+textblob
+cryptography
+
+# Async support
+aiofiles>=23.0.0
+httpx>=0.28.1
